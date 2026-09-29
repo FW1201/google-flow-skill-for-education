@@ -1,0 +1,35 @@
+---
+name: google-flow
+description: Create, compare, revise, organize and export images, videos, characters, scenes and custom tools through the Google Flow browser interface. Use when the user requests Flow production or workflow testing.
+metadata:
+  version: 0.2.0-alpha.1
+---
+
+# Google Flow
+
+Operate the user's identified Flow tab and complete the requested creative output. Inspect current controls: account availability, models, costs and duration options change. The bundled evidence records observed behavior, not a promise that every account has the same features.
+
+## Route the work
+
+- Generation, references and export: read [interface.md](references/interface.md).
+- Repeated quality improvement or model comparisons: read [video-testing.md](references/video-testing.md).
+- Characters, scene editing, collections and custom tools: read [assets-and-tools.md](references/assets-and-tools.md).
+- Missing editor controls, slow jobs or downloads: read [browser-recovery.md](references/browser-recovery.md).
+- Evidence and current validation limits: read [validation.md](references/validation.md). Do not describe unexecuted plans as tested strategies.
+
+## Production workflow
+
+1. Derive the brief from the user's request: subject, audience, ratio, length, sound/dialogue, style, source assets and output destination. Resolve unspecified creative details with reasonable choices; ask only when the answer would materially change the work. For series, identify the subject and style attributes that must remain stable.
+2. Select or create the project, then record its name and URL. Use a separate clearly named experiment project for exploration that the user requested. Preserve unrelated assets.
+3. Inspect the live generation settings and displayed cost. For controlled comparisons, prefer direct generation with one output per submission. Agent mode is useful for broader natural-language composition, but verify the proposed operations before spending credits. Respect an existing budget authorization; otherwise establish the scope before costly iterative testing. Never treat a default option or elapsed time as approval after an action has been rejected.
+4. Build a prompt around one main action, one camera movement, concrete visual anchors and explicit audio intent. Keep scene identity and reference assets constant during a model comparison. For frame-conditioned work, describe the motion from the supplied frame; for ingredient work, describe the role of each reference. Use available UI modes rather than guessing hidden parameters.
+5. Submit once. Record the model, mode, ratio, requested duration/resolution, output count, prompt, references, displayed cost and resulting card or job handle. Poll that job while it is live. A render card is not completion.
+6. Inspect each completed candidate visually and, for video, in playback with audio. Check motion, object permanence, physical interactions, camera continuity, exact text, sound and final composition. Download promising candidates and verify actual dimensions/duration/decodability. The helper `scripts/inspect_media.py` records technical facts; it cannot judge creative quality.
+7. Iterate against a named defect or uncertainty. Change one relevant factor for comparisons, then retest. Stop within the budget when the agreed criteria are met and a focused revision no longer improves the observed result. Describe the winner as best among the tested candidates for this brief.
+8. Assemble scenes or use a tool when the deliverable benefits from it. Confirm that edits persist and exported files correspond to the final selected revision. Return the actual media, project link, useful settings and material limitations.
+
+## Execution boundaries
+
+Use the browser controls available in the session. Ground locators in the current accessibility tree, DOM or screenshot; do not hard-code node numbers, account identifiers or private asset URLs in reusable instructions. Read the active upload guidance before submitting files. Existing permission to create a video does not authorize unrelated account, billing, sharing or privacy changes. Follow the live browser approval policy; if automatic review rejects a paid operation, preserve its prepared prompt and wait for the required explicit authorization rather than switching tools to submit it.
+
+Keep the local user's installed skill in their canonical skills directory. The repository is its versioned source package. Keep private session details and generated media out of public repositories; verify requested GitHub privacy before pushing.

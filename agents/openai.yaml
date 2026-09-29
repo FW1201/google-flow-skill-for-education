@@ -1,0 +1,6 @@
+interface:
+  display_name: "Google Flow"
+  short_description: "Create and compare Flow videos with verified browser workflows"
+  default_prompt: "Use $google-flow to create a video in my open Flow project, compare focused revisions within my credit budget, and deliver the verified best candidate."
+policy:
+  allow_implicit_invocation: true
