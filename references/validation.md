@@ -1,32 +1,27 @@
 # Validation status — 2026-09-30
 
-This alpha upgrade is based on live UI exploration and one completed image generation. It does not yet establish the best video model or a tested end-to-end video production strategy.
+Live testing used the signed-in user's Flow project with an explicit limit of 500 credits and no purchase. Account balance was 1,050 before the experiment and 798 after six video submissions: 252 credits consumed. Quoted costs were Omni 12, Veo Quality 100, Veo Fast 20, Veo Lite 10, a Lite start-frame revision 10, and a Quality start-frame revision 100. Costs and model availability can change by account and date.
 
 | Capability | Evidence | Status |
 | --- | --- | --- |
-| Project creation and rename | New Flow Lab project visible after rename | Verified |
-| Direct mode and model costs | Live settings: Omni 720p/8s/x1 12 credits, x2 24; Veo Quality x1 100 | UI verified; time/account dependent |
-| Image generation | Nano Banana 2, 16:9, x1, quoted 0 credits; ready asset visually inspected | Verified |
-| Image rename/info/download | Renamed asset, model info, local JPEG 1376×768 | Verified |
-| Text-to-video | Prepared Omni prompt; automatic review rejected submission | Awaiting explicit credit authorization |
-| Model A/B comparison | Protocol prepared; no video generated | Not executed |
-| Frames/ingredients video | Mode controls inspected | UI only |
-| Image revision/crop/upscale | Controls inspected | Not executed |
-| Characters | Creation page inspected | UI only |
-| Scene creation | Named empty scene and timeline inspected | Verified empty scene only |
-| Scene assembly/export | Needs generated videos | Not executed |
-| Tool catalog | Image/video/prompt/experimental categories inspected | UI only |
-| Custom tool | Second build completed; Done returned to project; saved tool reopened | Persistence verified; media behavior pending |
-| Sharing/delete/account upgrades | Outside required production mutations | Not executed |
+| Project and media organization | Named Flow Lab project, generated image/video cards, named scene, saved custom tool | Verified |
+| Direct video settings | Model, 影格/素材, 16:9, x1, live quoted credits observed | Verified in this account |
+| Image generation | Nano Banana 2 still I01, 16:9, quoted 0 credits; JPEG 1376×768 inspected | Verified |
+| Text-to-video | Four baseline submissions, each ready, downloaded; Omni identified as V01 | Verified |
+| Per-model baseline ranking | Non-Omni card pages did not expose a dependable model label after submission | Attribution unresolved |
+| Start-frame conditioning | I01 selected as 開始 frame; V05 Lite and V06 Quality generated from identical prompt | Verified |
+| Video file integrity | All six originals decoded; each 8 s, 1280×720, H.264 24 fps plus AAC stereo 48 kHz | Verified technical properties |
+| Visual comparison | Two-frame-per-second contact sheets for all clips; V05/V06 also played side by side in custom tool | Sampled visual review |
+| Audio meaning | Audio streams exist and decode, but requested ambience/no speech was not independently heard or transcribed | Open |
+| Scene assembly/export | V06 added as one eight-second clip; exported scene MP4 matched V06 SHA-256 byte for byte | Verified |
+| Custom tool | Saved/reopened Film Compare Lab; loaded two Flow videos, displayed 1280×720 and 8 s, and played side by side | Core preview verified |
+| Custom-tool JSON export | Download button clicked, but no JSON appeared in the observed Downloads folder | Unverified / possible tool defect |
+| Characters and templates | UI/catalog inspected; no representative generated character or template media output | UI only |
 
-## Observed reference image
+## Chosen output and limits
 
-The generated still has one ivory lantern, a rain-wet terrace, warm practical lights, cool mountain mist and sky space for ascent. The image was visually inspected and the original JPEG downloaded. File: evidence/I01-reference.jpg in the source repository.
+V06, **Veo 3.1 Quality with I01 as start frame**, was chosen as the best visual composition in this experiment. The lantern stayed complete and rose through the open blue sky while the terrace, roofs and mountains remained coherent in sampled frames and side-by-side playback. V05 Lite made the lantern more prominent; both were viable. The preferred original file had SHA-256 `0c1819f4e722e319b5322db96c8f17a5709b60d5d3db049555d7cc5109095872`; the Flow scene export had the same hash. The tested result is not a universal model-quality claim or a statistical comparison.
 
-Prompt and private session handles remain in the user's task artifact log. Reusable guidance contains no account email, credentials or session cookies.
+Reference still: [I01-reference.jpg](../evidence/I01-reference.jpg). Comparative sampled frames: [V05-contact.jpg](../evidence/V05-contact.jpg) and [V06-contact.jpg](../evidence/V06-contact.jpg). Original MP4s and private project/session details remain in the user's local task artifacts rather than this source package.
 
-The media-inspection helper passed on the real reference JPEG, a temporary synthetic MP4 containing video/audio streams and an invalid-file rejection check. The synthetic fixture is solely a script test and is not evidence of Flow video generation.
-
-## Open acceptance gates
-
-Generate multiple real video candidates within an explicitly authorized budget; download, inspect playback/audio and metadata; run a focused revision; select the best tested result; exercise reference conditioning, scene assembly/export and representative tool behavior; update this evidence table and version after those gates pass.
+The helper `scripts/inspect_media.py` checks media structure and decode integrity. Its synthetic fixture test verifies only the script; the real Flow files are the evidence for video generation. Do not turn a passing decode or visible audio waveform into a claim that sound content is correct.

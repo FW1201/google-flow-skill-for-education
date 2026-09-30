@@ -2,6 +2,8 @@
 
 Use the browser provider already bound to the user's Flow tab. Reconnect to the same tab after a tool reset; inspect its authoritative state before resubmitting anything.
 
+In one session, the existing Chrome Flow tab remained listed but explicitly returned `Debugger unattached`; native Chrome accessibility exposed only part of the site and coordinate clicks failed. Opening the **same project in a fresh tab in that same Chrome browser** restored the supported browser controls. Before doing this, check that no unsaved composer content will be lost, and never interpret a disconnected view as a failed generation. The new tab showed all ready assets, and the user-facing project tab was retained.
+
 ## Composer missing from accessibility tree
 
 In the observed interface the prompt appears as a container, not a textbox. Read-only DOM inspection found one `div[contenteditable="true"]` with class ProseMirror. The supported locator's fill operation successfully entered text. Reinspect if the page changes; do not assume uniqueness in an editor with multiple panes.
@@ -19,6 +21,8 @@ Record the job/card/tool handle on submission. Observe progress with reasonable 
 ## Download observation timeout
 
 A tested 1K image download completed into Downloads even though the browser download-event wait timed out and reset the session. Check the site's download state or the specific newly downloaded file before clicking again. Where the environment permits local file inspection, verify name, timestamp, file signature, size and dimensions. Copy verified deliverables to the task artifact directory; do not sweep unrelated downloads into the task.
+
+The video editor's download menu offered **720p 原始大小**, **1080p 已提升畫質** and a disabled 4K upgrade option. All experiment videos were downloaded through the original-size UI option. The single-clip scene export used **下載場景** and arrived directly as an MP4. A custom tool's JSON button produced no observed local file in the test; treat a click or enabled button as an attempted export, not a verified deliverable.
 
 Use the browser's supported file download controls or media-download API. Do not scrape credentials or replay hidden service endpoints to work around the UI.
 

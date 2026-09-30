@@ -2,7 +2,7 @@
 name: google-flow
 description: Create, compare, revise, organize and export images, videos, characters, scenes and custom tools through the Google Flow browser interface. Use when the user requests Flow production or workflow testing.
 metadata:
-  version: 0.2.0-alpha.1
+  version: 0.3.0
 ---
 
 # Google Flow
@@ -24,8 +24,8 @@ Operate the user's identified Flow tab and complete the requested creative outpu
 3. Inspect the live generation settings and displayed cost. For controlled comparisons, prefer direct generation with one output per submission. Agent mode is useful for broader natural-language composition, but verify the proposed operations before spending credits. Respect an existing budget authorization; otherwise establish the scope before costly iterative testing. Never treat a default option or elapsed time as approval after an action has been rejected.
 4. Build a prompt around one main action, one camera movement, concrete visual anchors and explicit audio intent. Keep scene identity and reference assets constant during a model comparison. For frame-conditioned work, describe the motion from the supplied frame; for ingredient work, describe the role of each reference. Use available UI modes rather than guessing hidden parameters.
 5. Submit once. Record the model, mode, ratio, requested duration/resolution, output count, prompt, references, displayed cost and resulting card or job handle. Poll that job while it is live. A render card is not completion.
-6. Inspect each completed candidate visually and, for video, in playback with audio. Check motion, object permanence, physical interactions, camera continuity, exact text, sound and final composition. Download promising candidates and verify actual dimensions/duration/decodability. The helper `scripts/inspect_media.py` records technical facts; it cannot judge creative quality.
-7. Iterate against a named defect or uncertainty. Change one relevant factor for comparisons, then retest. Stop within the budget when the agreed criteria are met and a focused revision no longer improves the observed result. Describe the winner as best among the tested candidates for this brief.
+6. Inspect each completed candidate visually and, for video, in playback with audio when the session permits listening. Check motion, object permanence, physical interactions, camera continuity, exact text, sound and final composition. Download promising candidates and verify actual dimensions/duration/decodability. The helper `scripts/inspect_media.py` records technical facts; it cannot judge creative quality or the meaning of the audio. Mark unreviewed audio as unknown.
+7. Iterate against a named defect or uncertainty. Change one relevant factor for comparisons, then retest. Record the generated asset ID or editor URL at submission/completion; Flow's media grid may not show the model later, and card order can change. Never infer per-asset model identity from position alone. Stop within the budget when the agreed criteria are met and a focused revision no longer improves the observed result. Describe the winner as best among the tested candidates for this brief.
 8. Assemble scenes or use a tool when the deliverable benefits from it. Confirm that edits persist and exported files correspond to the final selected revision. Return the actual media, project link, useful settings and material limitations.
 
 ## Execution boundaries

@@ -12,7 +12,9 @@ The project composer asks **你想製作什麼內容？** and offers **在提示
 
 ### Direct generation (tested navigation)
 
-Toggle Agent off, then open **設定觸發條件**. The panel exposes image/video mode, ratio, model and output count. In video mode it offers **影格** and **素材**. Omni 1.1 Flash showed 360p/720p and 4/6/8/10-second options. At 720p, 8 seconds, x1 the displayed cost was 12 credits; x2 was 24. Veo 3.1 Quality x1 showed 100 credits and removed the explicit duration/resolution controls. Check cost again immediately before a real submission; these values are only dated observations.
+Toggle Agent off, then open **設定觸發條件**. The panel exposes image/video mode, ratio, model and output count. In video mode it offers **影格** and **素材**. Omni 1.1 Flash showed 360p/720p and 4/6/8/10-second options. At 720p, 8 seconds, x1 the displayed cost was 12 credits; x2 was 24. In the tested account, Veo 3.1 Lite x1 showed 10 credits, Fast 20 and Quality 100. Veo removed the explicit duration/resolution controls; all downloaded examples were actually 8 seconds and 1280×720. Check cost again immediately before submission; these values are dated observations.
+
+For a starting-image video, set **影片 → 影格**, click **開始**, choose an existing project image, enter the motion prompt and confirm model, 16:9, x1 and cost. The tested starting frame was cleared from the composer after submission, so add it again for the next comparison. **素材** is a distinct mode; do not assume a selected start frame persists when switching modes.
 
 The tested image configuration Nano Banana 2, 16:9, x1 displayed 0 credits, generated one image and allowed original-size download. The input was an observed contenteditable ProseMirror div, not an accessibility textbox; see browser-recovery.md.
 

@@ -16,7 +16,7 @@ Create character opened a dedicated page with a description composer, archetype 
 
 ## Scenes
 
-New scene created an empty timeline. Controls exposed aspect ratio, mute, playback, previous/next clip, looping, full screen, timeline zoom, Add clip, edit selected clip, favorite and export. Add clip offered project videos and uploads; it did not offer the generated still. Export was disabled for the empty scene.
+New scene created an empty timeline. Controls exposed aspect ratio, mute, playback, previous/next clip, looping, full screen, timeline zoom, Add clip, edit selected clip, favorite and export. Add clip offered project videos and uploads; it did not offer the generated still. Export was disabled for the empty scene. After adding the selected eight-second V06 from the project video picker, **下載場景** became enabled. The downloaded single-clip scene MP4 was byte-identical to the V06 original; verify the file even if export appears to be a direct copy.
 
 For a real assembly, insert the selected ready videos in order, verify transitions/cuts and total duration, perform the requested edits, export, and check the resulting file. Do not substitute an empty scene for a finished film.
 
@@ -26,7 +26,7 @@ Tools has My tools, Community and Templates. New opens a natural-language tool b
 
 State the input type, output, actual controls, expected errors and how to verify the tool. Keep the builder page open until generation finishes and a usable preview appears. Use Done when available, return to My tools and reopen the result to verify persistence. One observed build had an in-progress URL but later showed Not found and was absent from My tools after navigating away; the cause is unproven. An in-progress route alone is not a saved artifact.
 
-The generated tool must be tested with a representative input. Review its visible code if it helps explain a defect, and request a focused repair. Report preview-only versus tested behavior explicitly.
+The Film Compare Lab was tested with two ready project videos. Its two picker slots loaded V05 and V06 and displayed 1280×720 / 8.0 s for both; playback showed the videos side by side. Its manual notes field accepted Traditional Chinese. The **下載 JSON 評測報告** button was enabled and clicked, but no JSON file appeared in the observed Downloads folder, so report export is unverified. The shared playback button still displayed pause at the end of the eight-second timeline in the tested run. Do not claim this generated tool's report or full synchronization works until a resulting file and seek/play states are checked. It also offers a single set of ratings for the pair rather than separate A/B ratings; state which video any written score refers to.
 
 ## Template map (observed, not execution-tested)
 
