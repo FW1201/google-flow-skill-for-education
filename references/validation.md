@@ -50,3 +50,8 @@ The reusable lessons are in [production-handoff.md](production-handoff.md) and [
 ## Continuity guidance update — 0.4.1
 
 The user requested explicit person/object detail consistency and visual logic. [continuity.md](continuity.md) adds identity cards, per-shot start/end-state ledgers, within-clip contact/occlusion checks, cross-cut spatial/causal checks, defect triage and eight behavioral acceptance scenarios. This is a workflow specification checked for structure and links; no new paid generations or independent temporal/creative qualification tests were performed for this update.
+
+
+## Optional ElevenLabs integration — 0.5.0
+
+The user requested an optional companion mechanism. [elevenlabs-optional.md](elevenlabs-optional.md) specifies opt-in routing, available capability discovery, separate budgets, one-sample pricing/generation, canonical text versus speech input, completion/listening status, mixing and missing-access behavior. Eight behavioral scenarios are listed for future evaluation. The earlier Chen/v4 case has user pronunciation acceptance; the generic optional routing introduced here has only static structure/link/synchronization checks, with no new paid end-to-end qualification run.

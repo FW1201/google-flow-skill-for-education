@@ -1,6 +1,6 @@
 # Multi-scene production, narration and captions
 
-Use this reference when Flow supplies shots for a film with external narration/captions, or when the user requests a partial revision. Flow remains the visual provider; use a separately authorized audio provider when requested. These decisions come from a poetry-film session on 2026-10-06, not a universal model ranking.
+Use this reference when Flow supplies shots for a film with external narration/captions, or when the user requests a partial revision. Flow remains the visual provider; use a separately authorized audio provider when requested. If the user selects ElevenLabs, follow [elevenlabs-optional.md](elevenlabs-optional.md); otherwise this workflow does not require that service. These decisions come from a poetry-film session on 2026-10-06, not a universal model ranking.
 
 ## Prepare a concrete production contract
 

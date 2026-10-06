@@ -2,7 +2,7 @@
 name: google-flow
 description: Create, compare, revise, organize and export images, videos, characters, scenes and custom tools through the Google Flow browser interface. Use when the user requests Flow production or workflow testing.
 metadata:
-  version: 0.4.1
+  version: 0.5.0
 ---
 
 # Google Flow
@@ -14,10 +14,15 @@ Operate the user's identified Flow tab and complete the requested creative outpu
 - Generation, references and export: read [interface.md](references/interface.md).
 - Repeated quality improvement or model comparisons: read [video-testing.md](references/video-testing.md).
 - Recurring people/objects, interacting subjects or multi-shot visual logic: read [continuity.md](references/continuity.md).
+- Optional ElevenLabs narration/recitation or voice conversion, when requested: read [elevenlabs-optional.md](references/elevenlabs-optional.md).
 - Multi-scene films, external narration, Chinese captions or partial revisions: read [production-handoff.md](references/production-handoff.md).
 - Characters, scene editing, collections and custom tools: read [assets-and-tools.md](references/assets-and-tools.md).
 - Missing editor controls, slow jobs or downloads: read [browser-recovery.md](references/browser-recovery.md).
 - Evidence and current validation limits: read [validation.md](references/validation.md). Do not describe unexecuted plans as tested strategies.
+
+## Optional external audio
+
+ElevenLabs is an opt-in companion, not a prerequisite for this skill. Keep it off for visual-only work, user-supplied audio or Flow-native sound unless the user selects it. A request for narration alone does not select a paid provider: propose ElevenLabs only when useful and resolve provider/budget authorization before charges; retain an existing explicit choice without asking again. When selected, follow [elevenlabs-optional.md](references/elevenlabs-optional.md) and load the relevant installed ElevenLabs skill/tools. Keep canonical display text, speech input, audio assets, timing and acceptance state separate. Missing access blocks only the requested external-audio stage; continue independent authorized visual work and clearly report the missing audio. Do not add a required connector dependency or force account setup into ordinary Flow tasks.
 
 ## Production workflow
 
