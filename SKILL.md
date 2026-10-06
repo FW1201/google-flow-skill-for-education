@@ -2,7 +2,7 @@
 name: google-flow
 description: Create, compare, revise, organize and export images, videos, characters, scenes and custom tools through the Google Flow browser interface. Use when the user requests Flow production or workflow testing.
 metadata:
-  version: 0.5.0
+  version: 0.6.0
 ---
 
 # Google Flow
@@ -15,6 +15,7 @@ Operate the user's identified Flow tab and complete the requested creative outpu
 - Repeated quality improvement or model comparisons: read [video-testing.md](references/video-testing.md).
 - Recurring people/objects, interacting subjects or multi-shot visual logic: read [continuity.md](references/continuity.md).
 - Optional ElevenLabs narration/recitation or voice conversion, when requested: read [elevenlabs-optional.md](references/elevenlabs-optional.md).
+- Native versus local editing decisions, three-platform limits and advanced post-production: read [platform-workflow.md](references/platform-workflow.md).
 - Multi-scene films, external narration, Chinese captions or partial revisions: read [production-handoff.md](references/production-handoff.md).
 - Characters, scene editing, collections and custom tools: read [assets-and-tools.md](references/assets-and-tools.md).
 - Missing editor controls, slow jobs or downloads: read [browser-recovery.md](references/browser-recovery.md).
@@ -33,7 +34,7 @@ ElevenLabs is an opt-in companion, not a prerequisite for this skill. Keep it of
 5. Submit once. Record the model, mode, ratio, requested duration/resolution, output count, prompt, references, displayed cost and resulting card or job handle. Poll that job while it is live. A render card is not completion.
 6. Inspect each completed candidate visually and, for video, in playback with audio when the session permits listening. Check motion, object permanence, physical interactions, camera continuity, exact text, sound and final composition. Review character/prop details within each clip and across cuts, including movement direction, gaze, handoffs, contact, occlusion, lighting and narrative cause/effect. Record timestamps and distinguish intended transitions from unexplained contradictions. Download promising candidates and verify actual dimensions/duration/decodability. For poetic or historical imagery, verify materials, wardrobe, props and depicted actions against the literal words as well as mood. The helper `scripts/inspect_media.py` records technical facts; it cannot judge creative quality or the meaning of the audio. Mark unreviewed audio as unknown.
 7. Iterate against a named defect or uncertainty. Change one relevant factor for comparisons, then retest. Record the generated asset ID or editor URL at submission/completion; Flow's media grid may not show the model later, and card order can change. Never infer per-asset model identity from position alone. Stop within the budget when the agreed criteria are met and a focused revision no longer improves the observed result. Describe the winner as best among the tested candidates for this brief.
-8. Assemble scenes or use a tool when the deliverable benefits from it. Confirm that edits persist and exported files correspond to the final selected revision. For partial revisions, preserve accepted tracks and scenes; after voice changes, re-time captions instead of forcing every phrase into old cue windows. Return the actual media, project link, useful settings and material limitations. A generated or decodable final file is a delivery state, not proof of pronunciation acceptance. Leave unresolved listening checks explicit.
+8. Assemble scenes or use a tool when the deliverable benefits from it. Inspect Flow native editing/Tools first; hand unmet precision, captions, mixing or reproducibility needs to available Codex tooling under [platform-workflow.md](references/platform-workflow.md). Product documentation is not proof that the current account/connector exposes an operation. Confirm that edits persist and exported files correspond to the final selected revision. For partial revisions, preserve accepted tracks and scenes; after voice changes, re-time captions instead of forcing every phrase into old cue windows. Return the actual media, project link, useful settings and material limitations. A generated or decodable final file is a delivery state, not proof of pronunciation acceptance. Leave unresolved listening checks explicit.
 
 ## Execution boundaries
 

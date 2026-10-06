@@ -55,3 +55,7 @@ The user requested explicit person/object detail consistency and visual logic. [
 ## Optional ElevenLabs integration — 0.5.0
 
 The user requested an optional companion mechanism. [elevenlabs-optional.md](elevenlabs-optional.md) specifies opt-in routing, available capability discovery, separate budgets, one-sample pricing/generation, canonical text versus speech input, completion/listening status, mixing and missing-access behavior. Eight behavioral scenarios are listed for future evaluation. The earlier Chen/v4 case has user pronunciation acceptance; the generic optional routing introduced here has only static structure/link/synchronization checks, with no new paid end-to-end qualification run.
+
+## Three-platform workflow — 0.6.0
+
+The user confirmed incorporation of the proposed modules with Google Flow, Codex and ElevenLabs capability boundaries. [platform-workflow.md](platform-workflow.md) records native-first routing, core versus advanced modules, current-documentation versus live/connector support, and explicit technical/visual/listening evidence. Structure, relative links and source/installed/remote synchronization are checked separately; the pending behavioral scenarios have not been executed and no new paid media was generated.

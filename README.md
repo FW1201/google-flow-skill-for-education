@@ -2,7 +2,7 @@
 
 Private, evidence-grounded Codex skill for producing and reviewing Google Flow media in the user's browser.
 
-Current package: **0.5.0. The workflow covers direct image/video generation, text-only model comparisons, image start-frame conditioning, project assets, scenes, custom tools, downloads, recovery, budget control and local verification. The live 2026-09-30 experiment submitted six videos, spent **252 of an authorized 500 Flow credits**, exported a selected eight-second scene and verified its file. See [validation](references/validation.md) for exactly what was tested and what remains uncertain.
+Current package: **0.6.0**. The workflow covers direct image/video generation, text-only model comparisons, image start-frame conditioning, project assets, scenes, custom tools, downloads, recovery, budget control and local verification. The live 2026-09-30 experiment submitted six videos, spent **252 of an authorized 500 Flow credits**, exported a selected eight-second scene and verified its file. See [validation](references/validation.md) for exactly what was tested and what remains uncertain.
 
 Install the skill contents into `~/.codex/skills/google-flow/`; keep repository-only evidence and this README outside the installed skill if desired. Invoke `$google-flow` with a concrete creative brief and a credit budget.
 
@@ -16,3 +16,5 @@ Version 0.4.0 adds multi-scene narration/caption handoff, literal visual anchors
 Version 0.4.1 adds [character/object continuity and scene logic](references/continuity.md): stable identity anchors, allowed state changes, shot-state ledgers, contact/occlusion review and cross-cut causal/spatial checks. Its behavioral scenarios remain pending live evaluation.
 
 Version 0.5.0 adds an [opt-in ElevenLabs companion](references/elevenlabs-optional.md). Visual-only work, supplied recordings and Flow-native sound do not require the connector. The optional route covers provider/voice/model selection, pricing and single-sample generation, pronunciation acceptance, track integration, caption timing and missing-access handling. No mandatory dependency or new paid test was added.
+
+Version 0.6.0 adds [three-platform capability boundaries and post-production](references/platform-workflow.md): Flow-native-first routing, eight core modules and four need-based advanced modules, optional ElevenLabs audio, explicit runtime/connector limits and rebuildable handoff. Official documentation was checked on 2026-10-06; no new paid or end-to-end behavioral qualification was run.

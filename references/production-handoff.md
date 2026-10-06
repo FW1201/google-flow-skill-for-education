@@ -45,3 +45,5 @@ Check the title, author, phase labels and final caption against the actual timel
 Record separately: provider completion, downloaded artifact, actual codecs/dimensions/duration, full decode, visual sampling/playback coverage, subtitle checks, pronunciation listening and user acceptance. Mark unavailable checks as open, not passed. If raw artifacts are no longer present, label retrospective summaries as conversation-derived and do not invent current hashes or file existence.
 
 Keep generated media, signed URLs, account/workspace IDs and session-specific asset mappings in local task records. Reusable skill references can contain sanitized lessons and bounded observations. Do not publish the user's media or private links as evidence without authorization.
+
+For native-first editing decisions, local tool limits, subtitle/mix/delivery modules and advanced workflows, read [platform-workflow.md](platform-workflow.md).

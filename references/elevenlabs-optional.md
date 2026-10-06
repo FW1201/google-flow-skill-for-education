@@ -67,3 +67,5 @@ These scenarios are specified for future evaluation; no new paid media generatio
 6. A generated sample with no listening: mark pronunciation open; do not promote completion/decode to a pass.
 7. Audio-only revision with accepted images: preserve visual sources, update paragraph/caption timing and recheck word-picture alignment.
 8. Flow clips with generated dialogue plus external narrator: prevent duplicate speech according to the sound brief.
+
+For native-first editing decisions, local tool limits, subtitle/mix/delivery modules and advanced workflows, read [platform-workflow.md](platform-workflow.md).
