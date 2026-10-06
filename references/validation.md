@@ -25,3 +25,23 @@ V06, **Veo 3.1 Quality with I01 as start frame**, was chosen as the best visual 
 Reference still: [I01-reference.jpg](../evidence/I01-reference.jpg). Comparative sampled frames: [V05-contact.jpg](../evidence/V05-contact.jpg) and [V06-contact.jpg](../evidence/V06-contact.jpg). Original MP4s and private project/session details remain in the user's local task artifacts rather than this source package.
 
 The helper `scripts/inspect_media.py` checks media structure and decode integrity. Its synthetic fixture test verifies only the script; the real Flow files are the evidence for video generation. Do not turn a passing decode or visible audio waveform into a claim that sound content is correct.
+
+
+## Poetry-film retrospective — 2026-10-06
+
+This section is reconstructed from the production conversation. The original task directory was absent during the skill update, so its files, hashes and screenshots were not reverified. It records bounded observations and user feedback, not a new live qualification run.
+
+| Area | Conversation evidence | Limit / resulting decision |
+| --- | --- | --- |
+| Multi-scene production | First 30 s recitation, later explanation; title and Traditional Chinese captions; about 136.5 s final file reported | Preserve timing contract and separate source text from speech input |
+| Budget | 12 Fast clips at observed 20 credits (240), then three replacements (60); Flow total 300 | Dated account-specific costs; maintain revision reserve and separate audio budget units |
+| Literal imagery | User rejected a cloth robe for 「一蓑煙雨」; replacement straw cape, staff/grass footwear and slow walking were generated | Reference correctness and moving-clip persistence need independent checks |
+| Asset recovery | Individual download observation failed; project ZIP supplied the clips | Validate/archive allowlist; no hidden endpoint replay or paid re-generation |
+| Visual-only revision | Original audio stream hash equality was reported after replacement shots | Hash claim is historical; compare current extracted streams when repeating |
+| Chinese captions | Font collection face/glyph issue was corrected after rendered inspection | Verify actual face and output, not font filename alone |
+| Audio feedback | User repeatedly reported extensive wrong pronunciation after initial voice and alias trials; alternate voices were tested | ASR/timing matches were not sufficient; require listening before calling readings correct |
+| v4 IPA route | Chen v4 short IPA sample and complete final voiceover were generated | No explicit final pronunciation pass; model superiority and tone accuracy remain unverified |
+| Final alignment | More than 2x per-cue acceleration found; replaced with paragraph timing and new captions | Preserve visuals but adapt captions to new speech; inspect tempo outliers |
+| Final render | 1280×720 H.264/AAC/mov_text and full decode reported | Technical delivery only; final linguistic quality still open |
+
+The reusable lessons are in [production-handoff.md](production-handoff.md) and [browser-recovery.md](browser-recovery.md). No original media, account identifiers or private result URLs are included in this retrospective.

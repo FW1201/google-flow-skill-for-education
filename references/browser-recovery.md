@@ -24,6 +24,14 @@ A tested 1K image download completed into Downloads even though the browser down
 
 The video editor's download menu offered **720p 原始大小**, **1080p 已提升畫質** and a disabled 4K upgrade option. All experiment videos were downloaded through the original-size UI option. The single-clip scene export used **下載場景** and arrived directly as an MP4. A custom tool's JSON button produced no observed local file in the test; treat a click or enabled button as an attempted export, not a verified deliverable.
 
+## Project ZIP fallback
+
+In the 2026-10-06 case, original-size individual video downloads sometimes yielded no local file, while the visible project menu's **下載專案** produced a ZIP containing the ready assets. Treat this as an observed fallback, not a guaranteed current control. Before another click, inspect the site/file state to distinguish an already-completed download from a genuine missing result. If the individual route fails, inspect the live project menu and download the project archive when available and authorized. This recovers assets without generating them again.
+
+Validate the ZIP signature, size and member list. Match selected entries to recorded asset titles/editor IDs and extract only the explicit task allowlist. Reject absolute paths, parent traversal and symlink entries; preserve unrelated Downloads. Do not extract the whole archive blindly or include unrelated project assets in deliverables. Record which local clip corresponds to which ready asset. A downloaded archive still needs media metadata/decode and creative review.
+
+Use supported page URLs and current browser APIs. A rejected browser URL or private-endpoint access is not a reason to switch tools to bypass the restriction. A project-menu download is appropriate only when it is independently permitted and exposed in the live UI.
+
 Use the browser's supported file download controls or media-download API. Do not scrape credentials or replay hidden service endpoints to work around the UI.
 
 ## Rejected operations

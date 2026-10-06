@@ -28,6 +28,12 @@ The reference-conditioned Lite and Quality clips both kept the lantern intact an
 
 The three non-Omni text-only assets were downloaded after generation, but the reviewed asset pages did not show their model identities. Keep their visual observations anonymous as candidate 02/03/04. Capture the model-to-asset mapping during submission in future work; never assign it later from grid order.
 
+## Meaning-driven and partial revisions
+
+For narration-led videos, use [production-handoff.md](production-handoff.md) before generating all shots. Define literal materials, props and actions as acceptance criteria as well as atmosphere. Verify the reference image, animate only the needed replacements, and inspect temporal persistence. Repeat shots and cuts can create continuity defects even if individual clips look good; review the assembled sequence.
+
+Preserve the user's accepted scope: a visual-only correction should retain accepted audio; an audio-only correction should retain visuals. Budget the targeted replacements separately and include them in cumulative provider totals. Do not infer audio acceptance from a request to finish rendering.
+
 ## Record facts and judgments separately
 
 For each candidate record: ID, project asset URL, status, prompt, model, reference IDs, settings, quoted credit cost, actual file properties, playback observations and next decision. Count retries in the budget; do not assume failed jobs are free or refunded without checking.
