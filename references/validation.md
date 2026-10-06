@@ -40,8 +40,13 @@ This section is reconstructed from the production conversation. The original tas
 | Visual-only revision | Original audio stream hash equality was reported after replacement shots | Hash claim is historical; compare current extracted streams when repeating |
 | Chinese captions | Font collection face/glyph issue was corrected after rendered inspection | Verify actual face and output, not font filename alone |
 | Audio feedback | User repeatedly reported extensive wrong pronunciation after initial voice and alias trials; alternate voices were tested | ASR/timing matches were not sufficient; require listening before calling readings correct |
-| v4 IPA route | Chen v4 short IPA sample and complete final voiceover were generated | No explicit final pronunciation pass; model superiority and tone accuracy remain unverified |
+| v4 IPA route | Chen v4 short IPA sample and complete final voiceover were generated; user subsequently explicitly confirmed pronunciation passed | User listening acceptance for this case; no independent assistant listening verification or general model superiority claim |
 | Final alignment | More than 2x per-cue acceleration found; replaced with paragraph timing and new captions | Preserve visuals but adapt captions to new speech; inspect tempo outliers |
-| Final render | 1280×720 H.264/AAC/mov_text and full decode reported | Technical delivery only; final linguistic quality still open |
+| Final render | 1280×720 H.264/AAC/mov_text and full decode reported; user later confirmed Chen + v4 readings | Technical delivery and case-specific user pronunciation acceptance; original artifacts still not reverified in this update |
 
 The reusable lessons are in [production-handoff.md](production-handoff.md) and [browser-recovery.md](browser-recovery.md). No original media, account identifiers or private result URLs are included in this retrospective.
+
+
+## Continuity guidance update — 0.4.1
+
+The user requested explicit person/object detail consistency and visual logic. [continuity.md](continuity.md) adds identity cards, per-shot start/end-state ledgers, within-clip contact/occlusion checks, cross-cut spatial/causal checks, defect triage and eight behavioral acceptance scenarios. This is a workflow specification checked for structure and links; no new paid generations or independent temporal/creative qualification tests were performed for this update.

@@ -8,6 +8,10 @@ Set observable acceptance criteria suited to the brief. For the lantern test: ex
 
 Use one prompt across models for an initial comparison. Keep ratio, output count, references and comparable duration constant where the UI allows it. Record differences that cannot be controlled. A single sample is a candidate comparison, not a statistical model ranking.
 
+## Continuity and scene logic
+
+For recurring people/objects and connected actions, use [continuity.md](continuity.md). Define stable details and allowed changes before submission; inspect identity, object persistence, grip/contact, occlusion and geometry during playback. Review adjacent cut boundaries and the delivered composition for screen direction, gaze, handoffs, weather/light progression and narrative cause/effect. Sampled frames cannot prove temporal contact. Use criterion-specific passed/failed/open/not-applicable findings with timestamps.
+
 ## Experiment sequence
 
 1. Produce a low-cost baseline with the intended duration and final-use framing. Inspect the whole clip before changing anything.
