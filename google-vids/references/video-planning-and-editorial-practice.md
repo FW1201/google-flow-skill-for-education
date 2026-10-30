@@ -62,3 +62,28 @@ Report checks performed and limitations separately. A timeline preview is not pr
 
 - FlipEdu's Google Vids articles describe scene-based production, common teacher workflows, and routes such as slide conversion, concept animation, screen recording, and character-led explanation: [author page with the beginner article](https://flipedu.parenting.com.tw/index.php/author/1324), [advanced workflow](https://flipedu.parenting.com.tw/article/011105).
 - The earlier project skill provides reusable production principles (brief, story/shot plan, controlled iteration, continuity, partial revision, and evidence-bounded QA), but its Flow commands and product assumptions do not transfer: [FW1201/google-flow-skill](https://github.com/FW1201/google-flow-skill).
+# Video quality acceptance
+
+Use this gate before calling an instructional video complete. Evaluate the rendered export, not just the editor canvas. Keep defects visible in a short QA note; don't convert an unverified item into a pass.
+
+## Hard gates
+
+- **Purpose and sequence:** The opening identifies the topic and intended learner. Each scene has one clear teaching job, and the order supports the learner from context through explanation or demonstration to a useful ending.
+- **Visual legibility:** Review at the target playback size. Main text is readable without pausing; as a starting point use titles around 32–44 px and supporting text around 24–32 px on a 1080p canvas. Keep essential text and faces inside the safe area, with strong text/background contrast. No clipping, collisions, accidental blank scenes, or unintended overlays.
+- **Caption integrity:** Every cue matches the spoken words when speech exists; correct names, numbers, punctuation, and Traditional Chinese. When there is no speech, label captions as editorial/on-screen guidance, not a transcript. Use at most two lines per cue, sensible phrase breaks, and enough time to read. For Chinese, aim for roughly 8–12 Chinese characters per second and normally 2–6 seconds per cue; shorten/re-time any cue that feels rushed in normal playback. Cues must not overlap unless simultaneous speakers are intentional. Confirm captions are actually enabled in playback or visibly burned into the picture by design.
+- **Audio:** Speech is intelligible and not clipped; music or effects do not mask it. Check the start/end, abrupt cuts, silence, and any unintended audio. If no audio was requested or the account cannot provide the needed language voice, report that fact and do not imply the video has narration.
+- **Continuity and timing:** Watch every scene boundary. No flashes, black frames, frozen frames, unexplained jumps, or transitions that obscure information. Pacing gives viewers time to read and observe the demonstrated action.
+- **Export and playback:** Open and play the exported file from beginning to end. Confirm the file opens, has the intended aspect ratio and expected runtime, and includes the reviewed picture, sound, and caption behavior. A visible export-complete message is not sufficient evidence by itself.
+
+## QA record
+
+Record project name, export filename, resolution/aspect ratio, runtime, caption type/language, audio status, and checks performed. For each check use **Pass**, **Needs revision**, or **Not applicable**, with a brief note for exceptions. Separate technical playback verification from editorial approval. If the only review was in the editor, call it an editor preview—not exported-video verification.
+
+## Practical editing heuristics
+
+- Build from the learner's question: state the outcome, show one step at a time, and end with a recap or next action.
+- Prefer a concrete screen/action/example over a paragraph on a slide. Keep each scene's on-screen copy to one key point; move explanation into narration or a companion handout.
+- Establish the visual hierarchy and caption-safe area before duplicating a layout. Use consistent type, color, alignment and placement, then vary shot scale or visual evidence to keep the sequence moving.
+- Cut pauses and repeated explanations while preserving context and the full action needed to learn. Do not speed up a demonstration past the point where a learner can follow the cursor, gesture, or interface.
+- Use transitions only to clarify a change in topic, place, time, or emphasis. Use cuts for continuous instruction. Keep object animation restrained and purposeful.
+- Review at normal speed and once at a smaller/mobile viewing size. A frame can look clean while paused and still be too brief or busy in motion.
