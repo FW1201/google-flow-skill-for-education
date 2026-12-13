@@ -29,6 +29,8 @@
 
 ### 核心亮點
 
+- **腳本先行審核與循環修訂閘門（Script-First Human-in-the-Loop Gate）**
+  - 使用者輸入需求後，Agent **不會直接燒點數生片**，而是先解構教學目標、旁白／對話腳本、逐鏡視覺與動作連戲表、字幕文案與預估點數，停下來讓使用者審閱；只要使用者提出修改意見，即進入**循環修正 → 再確認**迴圈，直到使用者明確點頭通過才正式啟動後續配音、生圖與 Google Flow 生片流程。
 - **雙執行引擎（Dual-Backend Routing）**
   - **Browser Mode（預設零安裝）**：直接操作使用者已開啟的 `https://flow.google.com/` 分頁，內建「Google 登入＋批次拖圖上傳」人機協作斷點與即時扣點確認（詳見 [references/interface.md](references/interface.md)）。
   - **`gflow-cli` 終端機／MCP 批次引擎（Opt-in 可選）**：完整支援 `i2v`（單首幀優先／同機位首尾幀）、`r2v`（Ingredients 參考圖與 `@Character` 角色實體）、`t2v`、`omni-1.2-flash` 可變秒數（`3–15s`）與 `360p` 低成本預演、`extend` / `chain` / `upscale` / `movie.toml`，並透過 `--max-credits` 在送出前強制保護點數上限（詳見 [references/gflow-cli-optional.md](references/gflow-cli-optional.md)）。
@@ -49,8 +51,10 @@
 
 ```mermaid
 flowchart TD
-    Brief["使用者主題 / 教案 / 詩文"] --> Genre["Stage 1: 選擇類型預設 (genre_presets.py)<br/>+ Audio-First 節奏與配音/BGM 生成"]
-    Genre --> Plan{"題材路由"}
+    Brief["使用者輸入需求指令"] --> Deconstruct["Stage 0 / 0.5: 解構需求、選定類型預設<br/>產出完整腳本、分鏡大綱與點數預估"]
+    Deconstruct --> ScriptGate{"使用者確認腳本無誤?"}
+    ScriptGate -- "提出修改意見 (循環修正)" --> Deconstruct
+    ScriptGate -- "確認通過 (解鎖後續生成)" --> Plan{"題材路由"}
     Plan -- "現代教學 / 紀錄 / 對話 / 實作" --> EduPlan["plan_edu_storyboard.py<br/>跨鏡動作與教具連戲規劃"]
     Plan -- "文言文 / 古詩詞" --> ClassicalPlan["translate_classical_brief.py<br/>白話深譯 + 典故拆解 + 去擺拍連續動作"]
     EduPlan --> Compile["Stage 2: compile_flow_prompts.py<br/>編譯官方 Flow/Veo/Omni 語法 (i2i + motion-only i2v + Audio:)"]
@@ -173,6 +177,8 @@ gflow credits user
 ## 5. 使用教學：對話指令範本與 CLI 實操 (Usage Guide)
 
 ### 方式 A：直接在 Antigravity / Claude Code / Codex 用自然語言呼叫
+
+> **互動確認流程說明**：送出以下任一指令後，Agent 會先**解構你的需求並產出完整腳本與逐鏡大綱（0 點數消耗）**供你審閱；你可以反覆提出修改意見直到滿意，回覆「確認開始生成」後才會啟動後續配音、生圖與 Google Flow 出片流程。
 
 你可以直接把以下任一範本貼給 AI Agent：
 

@@ -6,6 +6,15 @@ Use this reference when producing a multi-shot educational explainer, documentar
 
 Pick the closest preset from `scripts/genre_presets.py --list` (`stem-explainer`, `history-doc`, `language-dialogue`, `micro-lesson-vertical`, `howto-lab-demo`, or `classical-poetry`) to lock aspect ratio (`16:9` vs `9:16`), subtitle layout (`horizontal` vs `vertical`), readability backdrop (`pill`, `scrim`, `stroke`), loudness target (`-16` vs `-14 LUFS`), and QA rubric.
 
+## Stage 0.5 — Brief Deconstruction & Script Approval Gate (Mandatory Revision Loop)
+
+Before spending **any** image quota, TTS/BGM API calls, or Google Flow video credits, deconstruct the user's request into a clear, reviewable production script:
+
+1. **Deconstruct**: extract the core learning/narrative goal, target audience, genre preset, aspect ratio, estimated duration, audio route (voice/tone/BGM), and estimated Flow credit cap.
+2. **Draft structured script**: present (a) full spoken narration or dialogue lines (plus vernacular translation when source text is Classical Chinese), (b) shot-by-shot visual concept, framing scale, and cross-shot action continuity, and (c) exact on-screen subtitle/caption text.
+3. **Human-in-the-loop revision loop**: pause and ask the user to confirm. Whenever the user requests adjustments (wording, pacing, tone, shot breakdown, or visual metaphors), revise the script and re-present it—**repeating until the user explicitly approves**.
+4. **Unlock generation**: proceed to Stage 1–5 only after explicit user sign-off (unless the user explicitly asked upfront to skip script review and run straight through).
+
 ## Stage 1 — Audio-First Timing Contract
 
 Lock the spoken script, speaker roles, and runtime before generating paid video clips:
