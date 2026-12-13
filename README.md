@@ -94,8 +94,8 @@ flowchart TD
 ### Step 1：下載並安裝 Skill 至你的 AI Agent
 
 ```bash
-git clone https://github.com/FW1201/google-flow-skill.git
-cd google-flow-skill
+git clone https://github.com/FW1201/google-flow-skill-for-education.git
+cd google-flow-skill-for-education
 
 # A. 安裝至 Google Antigravity（或通用 ~/.agents 目錄）
 mkdir -p ~/.agents/skills
