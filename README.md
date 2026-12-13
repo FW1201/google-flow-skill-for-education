@@ -1,7 +1,7 @@
-# Google Flow Skill (`google-flow`)
+# Google Flow Skill for Education (`google-flow`)
 
-> **跨 AI Agent（Google Antigravity / Claude Code / OpenAI Codex）通用的 Google Flow 教學與電影級短片自動化製作 Skill**  
-> Evidence-grounded, cross-agent skill for planning, generating, verifying, and assembling educational and cinematic videos with **Google Flow** (Veo 3.1 & Omni 1.2 Flash), optional **`gflow-cli`** CLI/MCP batching, optional **Google AI Studio (Gemini TTS + Lyria BGM)** / **ElevenLabs** audio, and deterministic **FFmpeg** post-production.
+> **跨 AI Agent（Google Antigravity / Claude Code / OpenAI Codex）通用的 Google Flow 教育教學與敘事短片自動化製作 Skill**  
+> Evidence-grounded, cross-agent educational & cinematic video production skill powered by **Google Flow** (Veo 3.1 & Omni 1.2 Flash), optional **[`ffroliva/gflow-cli`](https://github.com/ffroliva/gflow-cli)** CLI/MCP batching, optional **Google AI Studio (Gemini TTS + Lyria BGM)** / **ElevenLabs** audio, multimodal QA gates, and deterministic **FFmpeg** post-production.
 
 - **Version**: `1.0.0`
 - **License**: [MIT](LICENSE)
@@ -19,6 +19,7 @@
 6. [Google Flow 模型與模式參數矩陣 (Model & Mode Matrix)](#6-google-flow-模型與模式參數矩陣-model--mode-matrix)
 7. [專案目錄、腳本與參考文件索引 (Repository Structure)](#7-專案目錄腳本與參考文件索引-repository-structure)
 8. [測試、點數安全與驗證邊界 (Testing, Safety & Validation)](#8-測試點數安全與驗證邊界-testing-safety--validation)
+9. [致謝與參考出處 (Credits & References)](#9-致謝與參考出處-credits--references)
 
 ---
 
@@ -335,3 +336,17 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_assemble_video.py
 1. **零私密資料入庫**：請勿將個人 Google 帳號信箱、Flow 專案 UUID、瀏覽器 Cookie Profile、`GEMINI_API_KEY` 或生成的客戶媒體檔提交至公開 Git 倉庫。
 2. **嚴格點數守門員**：批次執行前請務必確認額度並加上 `--max-credits`；分鏡階段務必先跑過 `verify_storyboard_semantics.py`，把時序與連戲問題在「零影片點數」的靜態圖階段解決。
 3. **驗證邊界誠實揭露**：`inspect_media.py --decode` 保證影音容器與串流可完整解碼，Gemini 多模態查驗閘門可有效攔截明顯的語意時序錯誤、缺漏字與畫面穿幫；但**破音字細微聲調自然度、配樂閃避聽感與最終教學美感，仍須由創作者本人進行最後一次播放視聽簽核**。完整實測紀錄請參閱 [references/validation.md](references/validation.md)。
+
+---
+
+## 9. 致謝與參考出處 (Credits & References)
+
+**Google Flow Skill for Education** 在設計與整合過程中參考並致謝以下開源專案、官方文件與社群實戰經驗：
+
+1. **[`ffroliva/gflow-cli`](https://github.com/ffroliva/gflow-cli)（Google Flow CLI & MCP Server，MIT License）**
+   - 本專案之可選終端機／MCP 批次自動化執行層（[references/gflow-cli-optional.md](references/gflow-cli-optional.md)）參考並對接自 `ffroliva/gflow-cli`。特別致謝該專案在非官方 Google Flow CLI 指令設計、模型與模式能力探測（`i2v`、`r2v`、`omni-1.2-flash`、`character`、`extend`、`upscale`、`movie.toml`）、本人授權上傳條款防護（`accept-upload-terms`）與送件前點數保護（`--max-credits`）上的開源貢獻。
+2. **Google 官方技術文件（Google Flow & Google AI Studio / Gemini API）**
+   - [Google Flow (`flow.google.com`)](https://flow.google.com/) 與 [Google Flow Help Center](https://support.google.com/flow/)：場景編排、首尾幀、Ingredients（素材參考）與角色一致性規範。
+   - [Google AI Studio & `google-genai` SDK](https://ai.google.dev/)：Veo 3.1 官方六段式鏡頭與 `Audio:` Foley 提示詞指南、Gemini TTS（單講者語氣控制與 `MultiSpeakerVoiceConfig` 雙講者對話）以及 Gemini Lyria 3 / 3.5 Interactions API 音樂生成規格。
+3. **社群工作流實戰啟發**
+   - 參考圖图 Elle（[`@Elleelledu`](https://x.com/Elleelledu/status/2131765441995719160)）分享之 Antigravity × Google Flow「聲音先決（Audio-First）」短片節奏控制、單首幀防變形實測經驗，以及本機 FFmpeg 側鏈閃避（`sidechaincompress`）後製思路，並於本專案進一步擴展為跨學科六大教育影片類型與四道多模態自動化查驗閘門。

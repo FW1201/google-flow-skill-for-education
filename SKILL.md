@@ -5,7 +5,7 @@ metadata:
   version: 1.0.0
 ---
 
-# Google Flow
+# Google Flow Skill for Education
 
 Operate the user's identified Flow tab (or the opt-in `gflow-cli` backend when installed and authorized) to complete the requested creative or educational output. Inspect current controls: account availability, models, costs and duration options change. The bundled evidence records observed behavior, not a promise that every account has the same features.
 

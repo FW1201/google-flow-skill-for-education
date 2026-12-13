@@ -1,5 +1,7 @@
 # Optional `gflow-cli` CLI & MCP Backend
 
+> **Upstream Attribution**: This optional CLI/MCP integration references and interoperates with **[`ffroliva/gflow-cli`](https://github.com/ffroliva/gflow-cli)** (open-source MIT License by `ffroliva`). All CLI command flags, `--max-credits` safety guards, and `accept-upload-terms` account-owner consent rules below are grounded in `gflow-cli` (`v0.117.0+`).
+
 Use this reference only when the user installs and requests the open-source `ffroliva/gflow-cli` tool (`https://github.com/ffroliva/gflow-cli`) for terminal or MCP batch automation of Google Flow. Browser Mode ([interface.md](interface.md)) remains the default, zero-install path.
 
 ## Risk & Boundary Notice
